@@ -1,0 +1,7 @@
+*.deb
+*.exe
+
+/model
+
+*.pkl
+cloudflared.exe
